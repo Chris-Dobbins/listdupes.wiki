@@ -1,6 +1,6 @@
 Welcome to the listdupes wiki!
 
-Here you can find documentation about installing and using listdupes.
+Here you can find documentation about installing and using listdupes:
 
 [What to Try if Listdupes Won't Run][1]
 
